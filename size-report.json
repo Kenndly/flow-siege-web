@@ -1,11 +1,11 @@
 {
   "target": "web",
   "artifact": "web",
-  "artifactBytes": 22509806,
+  "artifactBytes": 22531148,
   "pack": {
-    "rawBytes": 18589901,
-    "packBytes": 8829986,
-    "entries": 111,
+    "rawBytes": 18693576,
+    "packBytes": 8851167,
+    "entries": 118,
     "duplicates": 0,
     "top": [
       {
@@ -19,7 +19,7 @@
         "rawBytes": 1314761,
         "storedBytes": 1314761
       },
-      {"path": "_atlas/ui-0.rtex", "rawBytes": 8094744, "storedBytes": 806720},
+      {"path": "_atlas/ui-0.rtex", "rawBytes": 8094744, "storedBytes": 811471},
       {"path": "_atlas/effects-0.rtex", "rawBytes": 2040216, "storedBytes": 552098},
       {"path": "engine/fx/physis/flame_tall_16x4.png", "rawBytes": 531148, "storedBytes": 531148},
       {"path": "engine/fx/physis/flame_16x4.png", "rawBytes": 527712, "storedBytes": 527712},
@@ -37,19 +37,19 @@
     "enabled": true,
     "profile": "web",
     "maxPage": 2048,
-    "candidates": 69,
-    "atlased": 57,
+    "candidates": 73,
+    "atlased": 61,
     "framedSheets": 0,
     "duplicates": 1,
     "pages": 2,
-    "occupancyPercent": 91.1,
-    "sourceBytes": 1750636,
-    "atlasBytes": 10139238,
-    "storedBytes": 1359845,
-    "bytesSaved": 390791,
-    "gpuBytesBefore": 10484480,
+    "occupancyPercent": 92.3,
+    "sourceBytes": 1767137,
+    "atlasBytes": 10139514,
+    "storedBytes": 1364644,
+    "bytesSaved": 402493,
+    "gpuBytesBefore": 10631936,
     "gpuBytesAfter": 10134912,
-    "textureBindsBefore": 57,
+    "textureBindsBefore": 61,
     "textureBindsAfter": 2,
     "groups": [
       {
@@ -61,10 +61,10 @@
       },
       {
         "group": "ui",
-        "textures": 55,
-        "unique": 54,
+        "textures": 59,
+        "unique": 58,
         "pages": 1,
-        "occupancyPercent": 89.2
+        "occupancyPercent": 90.7
       }
     ],
     "excluded": [

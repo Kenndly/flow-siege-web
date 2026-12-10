@@ -1,23 +1,23 @@
 web: web — 21.5 MB
 
 контент (content.rpak):
-файлов: 111, исходный размер 17.7 MB -> пак 8.4 MB (47.5%)
+файлов: 118, исходный размер 17.8 MB -> пак 8.4 MB (47.3%)
 по папкам (в паке):
   6.3 MB	engine/  (исходно 6.9 MB)
   1.3 MB	_atlas/  (исходно 9.7 MB)
-  626.4 KB	ui/  (исходно 701.3 KB)
+  624.5 KB	ui/  (исходно 694.2 KB)
   110.3 KB	fonts/  (исходно 262.6 KB)
   49.6 KB	sprites/  (исходно 49.6 KB)
-  37.5 KB	scripts/  (исходно 111.6 KB)
-  9.5 KB	data/  (исходно 28.8 KB)
-  4.0 KB	(корень)  (исходно 28.6 KB)
-  2.4 KB	lang/  (исходно 6.9 KB)
-  739 B	maps/  (исходно 2.0 KB)
+  46.7 KB	scripts/  (исходно 145.4 KB)
+  14.2 KB	data/  (исходно 56.9 KB)
+  6.3 KB	(корень)  (исходно 69.5 KB)
+  3.3 KB	lang/  (исходно 10.1 KB)
+  1.5 KB	maps/  (исходно 4.0 KB)
 самые большие файлы (в паке):
   2.2 MB	engine/fx/physis/flame_tall_full_16x4.png  [без сжатия]
   1.5 MB	engine/fx/physis/smoke_full_8x8.png  [без сжатия]
   1.3 MB	engine/fx/physis/fireball_full_8x8.png  [без сжатия]
-  787.8 KB	_atlas/ui-0.rtex
+  792.5 KB	_atlas/ui-0.rtex
   539.2 KB	_atlas/effects-0.rtex
   518.7 KB	engine/fx/physis/flame_tall_16x4.png  [без сжатия]
   515.3 KB	engine/fx/physis/flame_16x4.png  [без сжатия]
@@ -30,11 +30,11 @@ web: web — 21.5 MB
   44.4 KB	ui/art/belt6.png  [без сжатия]
   33.6 KB	ui/art/wall.png  [без сжатия]
 атласы текстур (профиль web, страница до 2048):
-  57 текстур -> 2 стр., заполнение 91.1%, дубликатов 1
-  в паке: было 1.7 MB -> стало 1.3 MB (экономия 381.6 KB)
-  видеопамять: было 10.0 MB -> стало 9.7 MB
+  61 текстур -> 2 стр., заполнение 92.3%, дубликатов 1
+  в паке: было 1.7 MB -> стало 1.3 MB (экономия 393.1 KB)
+  видеопамять: было 10.1 MB -> стало 9.7 MB
   группа effects             2 текстур (2 уник.) -> 1 стр., 98.5%
-  группа ui                 55 текстур (54 уник.) -> 1 стр., 89.2%
+  группа ui                 59 текстур (58 уник.) -> 1 стр., 90.7%
   не в атласе: engine/fx/physis/fireball_full_8x8.png — too large (1024x1024 > 512)
   не в атласе: engine/fx/physis/flame_16x4.png — too large (1024x512 > 512)
   не в атласе: engine/fx/physis/flame_tall_16x4.png — too large (1024x512 > 512)
