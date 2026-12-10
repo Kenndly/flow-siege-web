@@ -1,0 +1,105 @@
+{
+  "target": "web",
+  "artifact": "web",
+  "artifactBytes": 22509806,
+  "pack": {
+    "rawBytes": 18589901,
+    "packBytes": 8829986,
+    "entries": 111,
+    "duplicates": 0,
+    "top": [
+      {
+        "path": "engine/fx/physis/flame_tall_full_16x4.png",
+        "rawBytes": 2320868,
+        "storedBytes": 2320868
+      },
+      {"path": "engine/fx/physis/smoke_full_8x8.png", "rawBytes": 1557716, "storedBytes": 1557716},
+      {
+        "path": "engine/fx/physis/fireball_full_8x8.png",
+        "rawBytes": 1314761,
+        "storedBytes": 1314761
+      },
+      {"path": "_atlas/ui-0.rtex", "rawBytes": 8094744, "storedBytes": 806720},
+      {"path": "_atlas/effects-0.rtex", "rawBytes": 2040216, "storedBytes": 552098},
+      {"path": "engine/fx/physis/flame_tall_16x4.png", "rawBytes": 531148, "storedBytes": 531148},
+      {"path": "engine/fx/physis/flame_16x4.png", "rawBytes": 527712, "storedBytes": 527712},
+      {"path": "ui/art/backdrop.png", "rawBytes": 445615, "storedBytes": 445615},
+      {"path": "engine/fonts/ui.ttf", "rawBytes": 512672, "storedBytes": 220575},
+      {"path": "fonts/ui.ttf", "rawBytes": 132224, "storedBytes": 55559},
+      {"path": "fonts/title.ttf", "rawBytes": 132164, "storedBytes": 55385},
+      {"path": "sprites/fx/fx.png", "rawBytes": 50762, "storedBytes": 50762},
+      {"path": "ui/art/belt.png", "rawBytes": 49031, "storedBytes": 49031},
+      {"path": "ui/art/belt6.png", "rawBytes": 45450, "storedBytes": 45450},
+      {"path": "ui/art/wall.png", "rawBytes": 34410, "storedBytes": 34410}
+    ]
+  },
+  "atlas": {
+    "enabled": true,
+    "profile": "web",
+    "maxPage": 2048,
+    "candidates": 69,
+    "atlased": 57,
+    "framedSheets": 0,
+    "duplicates": 1,
+    "pages": 2,
+    "occupancyPercent": 91.1,
+    "sourceBytes": 1750636,
+    "atlasBytes": 10139238,
+    "storedBytes": 1359845,
+    "bytesSaved": 390791,
+    "gpuBytesBefore": 10484480,
+    "gpuBytesAfter": 10134912,
+    "textureBindsBefore": 57,
+    "textureBindsAfter": 2,
+    "groups": [
+      {
+        "group": "effects",
+        "textures": 2,
+        "unique": 2,
+        "pages": 1,
+        "occupancyPercent": 98.5
+      },
+      {
+        "group": "ui",
+        "textures": 55,
+        "unique": 54,
+        "pages": 1,
+        "occupancyPercent": 89.2
+      }
+    ],
+    "excluded": [
+      {
+        "path": "engine/fx/physis/fireball_full_8x8.png",
+        "reason": "too large (1024x1024 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/flame_16x4.png",
+        "reason": "too large (1024x512 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/flame_tall_16x4.png",
+        "reason": "too large (1024x512 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/flame_tall_full_16x4.png",
+        "reason": "too large (2048x1024 > 512)",
+        "fixMaxSize": 512
+      },
+      {
+        "path": "engine/fx/physis/smoke_full_8x8.png",
+        "reason": "too large (1024x1024 > 512)",
+        "fixMaxSize": 512
+      },
+      {"path": "ui/art/backdrop.png", "reason": "too large (520x1209 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/belt.png", "reason": "too large (792x792 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/belt6.png", "reason": "too large (552x552 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/btn_wait.png", "reason": "too large (740x104 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/threat.png", "reason": "too large (640x152 > 512)", "fixMaxSize": 512},
+      {"path": "ui/art/wall.png", "reason": "too large (960x144 > 512)", "fixMaxSize": 512},
+      {"path": "sprites/fx/fx.png", "reason": "alone in group units"}
+    ]
+  }
+}
